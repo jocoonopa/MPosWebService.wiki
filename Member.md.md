@@ -5,7 +5,7 @@
 
 **url**
 
-`mpos/1.0/service/member/query`
+`/member/query`
 
 **input**
 
@@ -71,7 +71,7 @@ $ php artisan mpos-ws:member:query
 
 **url**
 
-`mpos/1.0/service/member/count`
+`/member/count`
 
 **input**
 
@@ -111,7 +111,7 @@ $ php artisan mpos-ws:member:count
 
 **url**
 
-`mpos/1.0/service/member/fields`
+`/member/fields`
 
 **output**
 
@@ -136,7 +136,7 @@ $ php artisan mpos-ws:member:fields
 
 ## Member district detail
 
-`mpos/1.0/service/member/district/query`
+`/member/district/query`
 
 **output**
 
@@ -174,7 +174,7 @@ $ php artisan mpos-ws:member:districts
 
 **url**
 
-`mpos/1.0/service/member/addressbook/query`
+`/member/addressbook/query`
 
 **input**
 
