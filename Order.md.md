@@ -50,6 +50,8 @@
 ```js
 
 {
+    "refundOrderID":163100000000337,
+    "mbCardNo":"1229099890912",
     "billAddr1":"pBillAddr1",
     "billAddr2":"pBillAddr2",
     "billAddr3":"pBillAddr3",
@@ -151,6 +153,8 @@ $ php artisan mpos-ws:order:create
     "keywords":"163100000000012",
     "queryFields":"orderID",
     "displayFields":`
+        refundOrderID;
+        mbCardNo;
         orderID;
         membershipType;
         orderDate;acctType;
@@ -207,6 +211,8 @@ $ php artisan mpos-ws:order:create
     "data": {
         "orderHeaders":[
             {
+                "refundOrderID":163100000000337,
+                "mbCardNo":"1229099890912"
                 "saveBy":"WebSite",
                 "orderItems":null,
                 "orderID":163100000000012,

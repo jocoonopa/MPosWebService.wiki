@@ -235,6 +235,18 @@ $ php artisan mpos-ws:product:query
                 "smallImg":"137943_s.gif",
                 "largeImg":"137943_l.jpg",
                 "enlargeImg":"137943_e.jpg",
+                "sizeGroup": [
+                    {
+                        "proID":102050,
+                        "prdPrice":12.5,
+                        "prdSize":"15CL",
+                    },
+                    {
+                        "proID":102051,
+                        "prdPrice":20,
+                        "prdSize":"25CL",
+                    }
+                ],
                 "pg1ID":null,
                 "pg2ID":null,
                 "pg3ID":null,
