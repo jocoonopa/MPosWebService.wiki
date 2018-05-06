@@ -61,17 +61,6 @@
                 "amountDisplayRule":" ", // Money / quantity / Empty
                 "apportionmentType":" ",
                 "rewardAmount":0,
-
-                "mixMatchFlag":"0",
-                "prdBrandEnu":"DULUC DUCRU",
-                "prdBrandZht":" ",
-                "prdNameEnu":"ST JULIEN 2ND WINE 2006",
-                "prdNameZht":" ",
-                "prdStatus":"A",
-                "prdPrice":255,
-                "promPrice":null,
-                "prdSizeDesc":"75CL",
-                "prdPack":"U"
             },
         ],
         "missedPromotions":[
